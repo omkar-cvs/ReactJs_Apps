@@ -45,7 +45,7 @@ const UserComp = () => {
   };
   return (
     <>
-      <h3>Welcome user reg page</h3>
+      {/* <h3>Welcome user reg page</h3> */}
       {isSubmitted && (
         <p style={{ color: "green" }}>Form submitted successfully!</p>
       )}

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { loginUser } from "../services/userService";
+import { useNavigate } from "react-router-dom";
 
 const Login = () => {
   const USER_INITIAL_DATA = {
@@ -8,6 +9,8 @@ const Login = () => {
   };
   const [formData, setFormData] = useState(USER_INITIAL_DATA);
   const [isLoggedIn, setLoggedIn] = useState(false);
+  const [isBadCred, setBadCred] = useState(false);
+  const navigate = useNavigate();
 
   const handleChange = (e) => {
     console.log("handleChange() clicked!");
@@ -33,20 +36,20 @@ const Login = () => {
     if (isValid) {
       console.log("Valide User ");
       setLoggedIn(true);
+      setBadCred(false);
+      navigate("/dashboard");
     } else {
       console.log("Please Enter correct credential ");
+      setBadCred(true);
       setLoggedIn(false);
     }
   };
 
   return (
     <>
-      <p>Welcome Long Page</p>
-      {isLoggedIn ? (
-        <p style={{ color: "green" }}>Login Success</p>
-      ) : (
-        <p style={{ color: "red" }}>Email or Password incorrect</p>
-      )}
+      {/* <p>Welcome Long Page</p> */}
+      {isLoggedIn && <p style={{ color: "green" }}>Login Success</p>}
+      {isBadCred && <p style={{ color: "Red" }}>Bad Credential</p>}
 
       <form onSubmit={handleSubmit}>
         <label>User Name / Eail Id: </label>

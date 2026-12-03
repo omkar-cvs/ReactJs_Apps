@@ -41,6 +41,12 @@
       "email": "omkar@gmail.com",
       "password": "1234",
       "id": "hZ8ao31Si-g"
+    },
+    {
+      "name": "omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "t9NH0JayoMY"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -1,17 +1,18 @@
-import { useState } from "react";
-
 import "./App.css";
-import RegistrationComp from "./components/RegistrationComp";
-import UserComp from "./components/UserComp.jsx";
-import Login from "./components/Login.jsx";
+import DefaultLayout from "./components/layout/DefaultLayout.jsx";
+import { BrowserRouter } from "react-router-dom";
+import AppRouter from "./router/AppRouter.jsx";
 
 function App() {
   return (
     <>
-      <h2>Welcome to React App </h2>
-      {/* <RegistrationComp /> */}
-      {/* <UserComp /> */}
-      <Login />
+      {/* <h2>Welcome to React App </h2> */}
+
+      <BrowserRouter>
+        <AppContext.Provider value={}>
+           <AppRouter />
+        </AppContext.Provider>
+      </BrowserRouter>
     </>
   );
 }
