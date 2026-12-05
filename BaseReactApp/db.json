@@ -1,0 +1,70 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Omkar",
+      "email": "omkar@gmail.com"
+    },
+    {
+      "name": "Omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "lgKaQyf2LNU"
+    },
+    {
+      "name": "Omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "66RuEZSp5k4"
+    },
+    {
+      "name": "Omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "cHwrdEwFIok"
+    },
+    {
+      "name": "Renu Singh",
+      "email": "renu@gmail.com",
+      "password": "1234",
+      "id": "3fZ2JPvA8TQ"
+    },
+    {
+      "name": "Omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "z1jCVSJ_TRU"
+    },
+    {
+      "name": "Omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "Ef52rSNffQM"
+    },
+    {
+      "name": "Omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "-9LHjB24Lxc"
+    },
+    {
+      "name": "Omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "ow00KxkrzIw"
+    },
+    {
+      "name": "Omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "f9xaLPQaaM8"
+    },
+    {
+      "name": "Omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234",
+      "id": "eb0fape4HHs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
