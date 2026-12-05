@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "omkar",
+      "email": "omkar@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": 2,
+      "name": "Shankar",
+      "email": "shankar@gmail.com",
+      "password": "1234"
+    },
+    { "id": 3, "name": "Shyam", "email": "Shyam@gmail.com", "password": "1234" }
+  ]
+}

@@ -1,11 +1,15 @@
 import { useState } from "react";
+import { BrowserRouter } from "react-router-dom";
 
 import "./App.css";
+import AppRouter from "./routes/AppRouter";
 
 function App() {
   return (
     <>
-      <h2>Welcome to React App </h2>
+      <BrowserRouter>
+        <AppRouter />
+      </BrowserRouter>
     </>
   );
 }
