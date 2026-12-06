@@ -24,7 +24,7 @@ const LoginComp = () => {
     const isValidUser = await loginUser(formData);
 
     if (isValidUser) {
-      navigate("/welcome", { status: {} });
+      navigate("/welcome", { state: { email: formData.email } });
     }
 
     console.log("isValidUser : ", isValidUser);

@@ -1,17 +1,35 @@
 {
   "users": [
     {
-      "id": 1,
+      "id": "1",
       "name": "omkar",
       "email": "omkar@gmail.com",
       "password": "1234"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Shankar",
       "email": "shankar@gmail.com",
       "password": "1234"
     },
-    { "id": 3, "name": "Shyam", "email": "Shyam@gmail.com", "password": "1234" }
-  ]
+    {
+      "id": "3",
+      "name": "Shyam",
+      "email": "Shyam@gmail.com",
+      "password": "1234"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "oa_TLejW38w"
+    },
+    {
+      "name": "Shyam",
+      "email": "shyam@gmail.com",
+      "password": "aa",
+      "id": "dDzrtC5GQcs"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

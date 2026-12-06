@@ -12,8 +12,8 @@ const AppRouter = () => {
     <div>
       <Routes>
         <Route path="/" element={<DefautlLayout />}>
-          <Route path="/login" element={<RegComp />} />
-          <Route path="/register" element={<LoginComp />} />
+          <Route path="/login" element={<LoginComp />} />
+          <Route path="/register" element={<RegComp />} />
           <Route path="/welcome" element={<WelcomComp />} />
 
           <Route path="/home" element={<Home />} />
